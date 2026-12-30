@@ -12,7 +12,11 @@ Point it at your music folders on your NAS or computer — browse-and-select, ne
 
 KirraMedia is the server core of the suite (library, auth/SSO, streaming, and the KirraCast endpoints). For the full bundle with installer and KirraNAS integration, see KirraPlaySuite.
 
-Version **0.1.0** (Phase 1). Sibling repos: [KirraPlay](https://github.com/KirraSyncAU/KirraPlay) · [KirraMedia](https://github.com/KirraSyncAU/KirraMedia) · [KirraCast](https://github.com/KirraSyncAU/KirraCast) · [KirraPlaySuite](https://github.com/KirraSyncAU/KirraPlaySuite)
+Version **0.7.7** (build 0.7.7+20261230). Sibling repos: [KirraPlay](https://github.com/KirraSyncAU/KirraPlay) · [KirraMedia](https://github.com/KirraSyncAU/KirraMedia) · [KirraCast](https://github.com/KirraSyncAU/KirraCast) · [KirraPlaySuite](https://github.com/KirraSyncAU/KirraPlaySuite)
+
+## Help → About
+
+In the app, **Help → ⭐ About KirraMedia** (no separate About tab) shows version/build, links to [this repo](https://github.com/KirraSyncAU/KirraMedia), the [KirraSyncAU organisation](https://github.com/KirraSyncAU), [releases/updates](https://github.com/KirraSyncAU/KirraMedia/releases), the [changelog](CHANGELOG.md) and [issue reporting](https://github.com/KirraSyncAU/KirraMedia/issues), plus **Copy system info** (no passwords, tokens or secrets). The small version in the header/footer opens it.
 
 ## Credit
 
